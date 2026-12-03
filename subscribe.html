@@ -7,7 +7,8 @@ h1 { font-size: 1.7em; margin: .5em 0 0; }
 article { border-top: 1px solid #ddd; padding: 1.5em 0; }
 .meta { color: #888; font-size: .8em; text-transform: uppercase; letter-spacing: .06em; }
 h2 { font-size: 1.2em; margin: .3em 0; }
-img { max-width: 100%; height: auto; display: block; margin: .8em 0; border-radius: 4px; }
+img, video { max-width: 100%; max-height: 85vh; width: auto; height: auto; display: block;
+             margin: .8em 0; border-radius: 4px; object-fit: contain; }
 .row { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid #ddd; }
 .row label { flex: 1; }
 button { font: inherit; font-size: .9em; padding: 6px 12px; border: 1px solid #999;
@@ -26,7 +27,8 @@ button { font: inherit; font-size: .9em; padding: 6px 12px; border: 1px solid #9
 <div class="row"><label><input type="checkbox" checked data-name="You Are In The Bike Lane Richmond" data-url="https://rvabikefeed.github.io/feeds/youareinthebikelane-richmond.xml"> You Are In The Bike Lane Richmond</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/youareinthebikelane-richmond.xml">Copy feed link</button></div>
 <div class="row"><label><input type="checkbox" checked data-name="River City Ramblers RVA" data-url="https://rvabikefeed.github.io/feeds/river-city-ramblers-rva.xml"> River City Ramblers RVA</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/river-city-ramblers-rva.xml">Copy feed link</button></div>
 <div class="row"><label><input type="checkbox" checked data-name="Bike Monday Bros" data-url="https://rvabikefeed.github.io/feeds/bikemondaybros.xml"> Bike Monday Bros</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/bikemondaybros.xml">Copy feed link</button></div>
-<div class="row"><label><input type="checkbox" checked data-name="Cutty Cap Richmond" data-url="https://rvabikefeed.github.io/feeds/cuttycaprichmond.xml"> Cutty Cap Richmond</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/cuttycaprichmond.xml">Copy feed link</button></div><button class="big" onclick="downloadList()">Add these to my feed reader</button><p class="note">This downloads a small file. In your feed reader (Inoreader, Feedly, NetNewsWire and others), choose Import and pick that file.</p><script>
+<div class="row"><label><input type="checkbox" checked data-name="Cutty Cap Richmond" data-url="https://rvabikefeed.github.io/feeds/cuttycaprichmond.xml"> Cutty Cap Richmond</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/cuttycaprichmond.xml">Copy feed link</button></div>
+<div class="row"><label><input type="checkbox" checked data-name="Cutty Club" data-url="https://rvabikefeed.github.io/feeds/cutty-club.xml"> Cutty Club</label><button onclick="copyLink(this)" data-url="https://rvabikefeed.github.io/feeds/cutty-club.xml">Copy feed link</button></div><button class="big" onclick="downloadList()">Add these to my feed reader</button><p class="note">This downloads a small file. In your feed reader (Inoreader, Feedly, NetNewsWire and others), choose Import and pick that file.</p><script>
 function copyLink(btn) {
   var u = btn.getAttribute('data-url');
   function done() { btn.textContent = 'Copied!'; setTimeout(function () { btn.textContent = 'Copy feed link'; }, 1500); }
